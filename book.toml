@@ -1,0 +1,12 @@
+[book]
+title = "Minecraft Data Packs: A Complete Guide"
+authors = ["Marsley"]
+description = "Building anything in Java Edition with data packs — from your first command to custom worlds"
+language = "en"
+src = "src"
+
+[output.html]
+site-url = "/minecraft-data-packs-guide/"
+git-repository-url = "https://github.com/maybenotconnor/minecraft-data-packs-guide"
+default-theme = "rust"
+preferred-dark-theme = "navy"

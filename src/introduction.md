@@ -14,4 +14,4 @@ It assumes no prior programming experience and is written for readers aged 12 an
 
 Everything is hands-on and every example traces to current Java Edition behavior: you begin in the chat box on the very first page and end with data packs you can share.
 
-> **Note.** Screenshots are still being captured; figures appear as "Figure (to be captured)" callouts for now.
+> **Note.** Screenshots are still being captured; figures appear as "Figure (to be captured)" callouts for now. Want to help capture them? See [how to contribute](https://github.com/maybenotconnor/minecraft-data-packs-guide/blob/main/CONTRIBUTING.md).

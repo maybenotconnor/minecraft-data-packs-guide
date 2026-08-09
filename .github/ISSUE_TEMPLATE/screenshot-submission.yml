@@ -1,0 +1,35 @@
+name: Screenshot submission
+description: Submit captured figures for a chapter (if you'd rather not open a PR)
+title: "[Screenshots] Ch __"
+labels: ["screenshot"]
+body:
+  - type: input
+    id: chapter
+    attributes:
+      label: Chapter
+      placeholder: "e.g. Chapter 1 — Your First Commands"
+    validations:
+      required: true
+  - type: textarea
+    id: images
+    attributes:
+      label: Images
+      description: Drag and drop your PNGs here. Note which figure each one is (fig 1, fig 2, ... in the order they appear in the chapter's screenshot issue).
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Game version
+      placeholder: "e.g. Java Edition 26.2"
+    validations:
+      required: true
+  - type: checkboxes
+    id: settings
+    attributes:
+      label: Capture settings
+      options:
+        - label: Vanilla (no shaders, mods, or custom resource packs)
+          required: true
+        - label: Default textures, GUI Scale 3, PNG
+          required: true

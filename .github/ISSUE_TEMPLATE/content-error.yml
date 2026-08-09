@@ -1,0 +1,33 @@
+name: Content error
+description: Something in the book doesn't match what the game actually does
+title: "[Error] Ch __: short description"
+labels: ["content"]
+body:
+  - type: input
+    id: chapter
+    attributes:
+      label: Chapter / appendix
+      placeholder: "e.g. Chapter 16 — Loot Tables"
+    validations:
+      required: true
+  - type: textarea
+    id: quote
+    attributes:
+      label: What the book says
+      description: Quote the sentence, command, or JSON that's wrong.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What the game actually does
+      description: What happens when you try it — error message, wrong behavior, etc.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Game version
+      placeholder: "e.g. Java Edition 26.2"
+    validations:
+      required: true

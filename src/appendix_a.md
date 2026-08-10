@@ -90,7 +90,7 @@
 - **`tp`** is the built-in alias of **`teleport`**; both run the same command. It lives
   under `Commands/teleport` (there is no separate `Commands/tp` page), so the
   syntax above is the authoritative one.
-- **`gamerule`** is used as a command (e.g. `/gamerule keepInventory true`) and is also
+- **`gamerule`** is used as a command (e.g. `/gamerule keep_inventory true`) and is also
   discussed where world settings come up; its syntax line traces to `Commands/gamerule`.
 - Long branching commands (`/execute`, `/scoreboard`, `/data`, `/item`, `/loot`, `/test`)
   are summarized to their top-level forms here. The full syntax trees are in the body

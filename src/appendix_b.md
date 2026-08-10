@@ -46,14 +46,14 @@ version. A single integer is interpreted as that major version: `82`, `[82]`, an
 all mean the same thing. For `max_format`, a single integer is interpreted as *any* minor
 version of that major.
 
-A modern data pack for Minecraft 1.21.9 and newer looks like this:
+A modern data pack for Minecraft 26.2 looks like this:
 
 ```json
 {
   "pack": {
-    "description": "Example datapack for Minecraft 1.21.9",
-    "min_format": 88,
-    "max_format": 88
+    "description": "Example datapack for Minecraft 26.2",
+    "min_format": 107,
+    "max_format": 107
   }
 }
 ```
@@ -104,7 +104,7 @@ This is the part that actually matters when you sit down to write a pack: you lo
 up from the game itself rather than memorizing it. There are two built-in ways to read the
 pack format of the version you are running:
 
-1. **The `/version` command** — run it in-game (it requires cheats).
+1. **The `/version` command** — run it in-game (it needs commands allowed).
 2. **The `F3 + V` debug hotkey.**
 
 Either one reports the pack format the running game supports. Whatever number it gives you is
@@ -112,9 +112,9 @@ the number to put in your `pack.mcmeta`.
 
 ### One concrete worked value
 
-As a worked example you can check against, the data pack format for Minecraft 1.21.9 and
-newer is 88. The modern `pack.mcmeta` shown earlier uses it:
-`"min_format": 88, "max_format": 88`.
+As a worked example you can check against, the data pack format for Minecraft 26.2
+is 107. The modern `pack.mcmeta` shown earlier uses it:
+`"min_format": 107, "max_format": 107`.
 
 > **Looking up any other version's number.** Format numbers change with almost every release, so
 > there's no point memorizing a full table, and the printed one would be out of date by the time
@@ -133,6 +133,6 @@ newer is 88. The modern `pack.mcmeta` shown earlier uses it:
 | `pack_format` | legacy | single int | Back-compat only; **omit** on new-only packs |
 | `supported_formats` | legacy | int, `[a, b]`, or `{min_inclusive, max_inclusive}` | Back-compat only; **omit** on new-only packs |
 
-- **A concrete data pack format to check against:** 88 (Minecraft 1.21.9+).
+- **A concrete data pack format to check against:** 107 (Minecraft 26.2).
 - **To read your version's number:** `/version` or `F3 + V`.
 - **For the full number → version table:** look it up live on the Minecraft Wiki's *Pack format* page.
